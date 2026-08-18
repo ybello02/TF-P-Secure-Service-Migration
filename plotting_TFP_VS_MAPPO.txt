@@ -1,0 +1,4 @@
+python -m src.experiments.plot_MAPPO_TFP \
+  --csvdir outputs/runs/enriched_20260515_122524/csv \
+  --train_csv training_metrics_enriched_20260515_122524.csv \
+  --mappo_csv outputs/runs/mappo_20260517_123206/csv/mappo_metrics_mappo_20260517_123206.csv
